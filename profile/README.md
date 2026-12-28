@@ -1,8 +1,8 @@
-# VarOps
+# Things we built along the way
 
 [Website](https://varops.com) · [Research](https://varops.com/acropolis/) · [𝕏](https://x.com/varopsco) · [LinkedIn](https://www.linkedin.com/company/varops)
 
-**Things we built along the way.**
+---
 
 At [VarOps](https://varops.com), we build Resident AI. Along the way, we build infrastructure, developer tools, protocols, and occasionally things we wish someone else had already built.
 
